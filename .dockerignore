@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyo
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Data (generated at runtime — mount as volume)
+data/
+
+# Notebooks & dev files
+main.ipynb
+utils.py
+*.ipynb_checkpoints/
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

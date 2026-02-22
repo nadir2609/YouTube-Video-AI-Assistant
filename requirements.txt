@@ -1,0 +1,13 @@
+youtube-transcript-api
+langchain==1.2.10
+langchain-core==1.2.14
+langchain-community==0.4.1
+langchain-huggingface==1.2.0
+langchain-openai==1.1.10
+langchain-text-splitters==1.1.1
+faiss-cpu==1.13.2
+python-dotenv==1.2.1
+openai==2.21.0
+# sentence-transformers only needed for local embedding; app uses HuggingFace Inference API
+# sentence-transformers==5.2.3
+streamlit==1.54.0

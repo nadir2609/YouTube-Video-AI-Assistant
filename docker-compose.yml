@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: youtube-rag-chat
+    ports:
+      - "8501:8501"
+    environment:
+      - HUGGINGFACEHUB_API_KEY=${HUGGINGFACEHUB_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./data:/app/data   # persist transcripts & FAISS index across restarts
+    restart: unless-stopped
