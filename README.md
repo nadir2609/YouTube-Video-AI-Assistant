@@ -2,7 +2,7 @@
 
 Ask natural-language questions about any YouTube video and get answers grounded in its transcript — powered by LangChain, FAISS, HuggingFace embeddings, and an LLM via OpenRouter.
 
-🔗 **Live Demo:** [http://your-ec2-ip:8501](http://your-ec2-ip:8501)
+🔗 **Live Demo:** [Link](http://13.60.88.141:8501/)
 
 ## How it works
 
